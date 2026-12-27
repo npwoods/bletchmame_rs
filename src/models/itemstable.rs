@@ -792,7 +792,7 @@ enum ItemDetails {
 	Software {
 		software_list: Arc<SoftwareList>,
 		software: Arc<Software>,
-		machine_indexes: SmallVec<[usize; 2]>,
+		machine_indexes: SmallVec<usize, 2>,
 	},
 	Unrecognized {
 		details: PrefsItemDetails,

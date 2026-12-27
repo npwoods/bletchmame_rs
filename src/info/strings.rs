@@ -14,7 +14,7 @@ const MAGIC_STRINGTABLE_END: &[u8; 2] = &[0x9F, 0x99];
 #[derive(Debug)]
 pub struct StringTableBuilder {
 	data: Vec<u8>,
-	map: HashMap<u64, SmallVec<[UsizeDb; 4]>>,
+	map: HashMap<u64, SmallVec<UsizeDb, 4>>,
 }
 
 impl StringTableBuilder {
