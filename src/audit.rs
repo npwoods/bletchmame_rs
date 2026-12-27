@@ -67,7 +67,7 @@ pub enum AuditSeverity {
 pub enum AssetLocation {
 	Paths {
 		software_list_name: Option<SmolStr>,
-		targets: SmallVec<[SmolStr; 3]>,
+		targets: SmallVec<SmolStr, 3>,
 	},
 	Absolute(SmolStr),
 }
