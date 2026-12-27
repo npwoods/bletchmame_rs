@@ -17,7 +17,12 @@ fn main() -> Result<(), Box<dyn Error>> {
 	println!("cargo::rerun-if-changed={icon_png}");
 
 	// build Slint stuff (settings live in slint-project.json)
-	slint_build::compile("slint-project.json").unwrap();
+	let mut slint_config = slint_build::CompilerConfiguration::new();
+	if env::var_os("CARGO_FEATURE_UI_HARNESS").is_some() {
+		// uiprobe's element queries rely on Slint debug info
+		slint_config = slint_config.with_debug_info(true);
+	}
+	slint_build::compile_with_config("slint-project.json", slint_config).unwrap();
 
 	// Qt interop stuff
 	#[cfg(feature = "slint-qt-backend")]

@@ -85,6 +85,7 @@ export component InputDialog inherits Window {
                         }
 
                         ComboBox {
+                            accessible-label: category.name;
                             model: category.option-names;
                             current-index: category.current-option-index;
                             horizontal-stretch: 1;

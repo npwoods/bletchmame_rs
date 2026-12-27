@@ -751,6 +751,7 @@ dependencies = [
  "tokio",
  "tracing",
  "tracing-subscriber",
+ "uiprobe",
  "unicase",
  "uuid",
  "win32job",
@@ -6590,6 +6591,26 @@ dependencies = [
  "tempfile",
  "windows-sys 0.61.2",
 ]
+
+[[package]]
+name = "uiprobe"
+version = "0.19.1"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "eb5f357f9d885d9fc951bc7edc8a0c871c57e26a5f5f99116375284de9489614"
+dependencies = [
+ "i-slint-backend-testing",
+ "serde",
+ "serde_json",
+ "slint",
+ "toml",
+ "uiprobe-hooks",
+]
+
+[[package]]
+name = "uiprobe-hooks"
+version = "0.1.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "a72798f89df62d0b36fe991f07fd443e7392ddce89f1fa7869b62e02479d4abf"
 
 [[package]]
 name = "unescaper"

@@ -1,4 +1,8 @@
 #![cfg_attr(not(test), windows_subsystem = "windows")]
+// `uiprobe` is optional behind `ui-harness` and used by tests/ui.rs; referencing it here
+// keeps Cargo's `unused_dependencies` lint quiet for non-test builds
+#[cfg(feature = "ui-harness")]
+use uiprobe as _;
 mod action;
 mod appstate;
 mod appwindow;

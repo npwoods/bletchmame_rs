@@ -25,6 +25,7 @@ export component NameCollectionDialog inherits Window {
     }
     VerticalBox {
         line-edit := LineEdit {
+            accessible-label: "Collection Name";
             text <=> root.text;
             height: 30px;
             edited(new-text) => {

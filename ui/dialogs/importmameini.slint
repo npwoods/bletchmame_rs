@@ -65,6 +65,7 @@ export component ImportMameIniDialog inherits Dialog {
                 }
 
                 ComboBox {
+                    accessible-label: entry.path-type;
                     width: root.column-2-width;
                     model: entry.dispositions;
                     current-index: entry.current-disposition-index;
