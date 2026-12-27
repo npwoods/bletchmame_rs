@@ -2,6 +2,7 @@
 All notable changes to this project are documented in this file.
 
 ## [3.2] - Unreleased
+- Introduced Slint UI tests using the `uiprobe` crate
 
 ## [3.1] - 2026-11-22
 - Adding support for configuring MAME "Artwork" and "BGFX" paths and MAME video options (`-video` at the command line)

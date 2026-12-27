@@ -144,6 +144,7 @@ export component PathsDialog inherits Window {
             }
 
             ComboBox {
+                accessible-label: "Show Paths For:";
                 model: path-labels;
                 current-index <=> path-label-index;
                 selected => {

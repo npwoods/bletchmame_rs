@@ -20,6 +20,7 @@ export component ConnectToSocketDialog inherits Window {
 
         HorizontalBox {
             LineEdit {
+                accessible-label: "Hostname or IP Address";
                 text <=> root.host-text;
                 accepted => {
                     root.accepted();
@@ -31,6 +32,7 @@ export component ConnectToSocketDialog inherits Window {
 
             LineEdit {
                 width: 100px;
+                accessible-label: "Port";
                 text <=> root.port-text;
                 input-type: number;
                 accepted => {

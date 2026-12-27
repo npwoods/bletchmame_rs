@@ -89,6 +89,7 @@ export component CheatsDialog inherits Window {
                         }
 
                         Slider {
+                            accessible-label: entry.description;
                             value: entry.value;
                             minimum: entry.minimum;
                             maximum: entry.maximum;
@@ -108,6 +109,7 @@ export component CheatsDialog inherits Window {
                         }
 
                         ComboBox {
+                            accessible-label: entry.description;
                             model: entry.items;
                             vertical-stretch: 0;
                         }

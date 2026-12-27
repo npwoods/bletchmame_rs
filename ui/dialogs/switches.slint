@@ -44,6 +44,7 @@ export component SwitchesDialog inherits Window {
                     }
 
                     ComboBox {
+                        accessible-label: entry.name;
                         model: entry.options;
                         current-index: entry.current-option-index;
                         selected(value) => {

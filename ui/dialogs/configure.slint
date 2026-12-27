@@ -151,6 +151,7 @@ export component ConfigureDialog inherits Window {
                             ComboBox {
                                 row: 0;
                                 col: 1;
+                                accessible-label: "BIOS Selection";
                                 model: root.bios-selection-model;
                                 enabled: root.bios-selection-model.length >= 2;
                                 current-index <=> bios-selection-index;

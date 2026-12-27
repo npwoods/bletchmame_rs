@@ -115,7 +115,7 @@ export component DevicesAndImagesList {
     ListView {
         vertical-scrollbar-policy: always-on;
         for data[index] in root.state.entries: HorizontalLayout {
-            height: 30px;
+            height: 34px;
             horizontal-stretch: 1;
 
             // controls
@@ -137,6 +137,7 @@ export component DevicesAndImagesList {
             }
 
             if data.current-option-index >= 0: ComboBox {
+                accessible-label: data.display-tag;
                 horizontal-stretch: 1;
                 model: data.option-descriptions;
                 current-index: data.current-option-index;
