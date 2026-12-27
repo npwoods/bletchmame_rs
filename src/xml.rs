@@ -321,7 +321,7 @@ mod test {
 	#[test_case(Cow::Owned("&lt;escaping&gt; &amp; things".into()), Ok("<escaping> & things"))]
 	pub fn cow_bytes_to_str(input: Cow<'_, str>, expected: Result<&str, ()>) {
 		let actual = super::cow_bytes_to_str(input);
-		let actual = actual.as_ref().map_or_else(|_| Err(()), |x| Ok(x.as_ref()));
+		let actual = actual.as_ref().map_or(Err(()), |x| Ok(x.as_ref()));
 		assert_eq!(expected, actual);
 	}
 
